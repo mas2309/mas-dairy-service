@@ -1,0 +1,17 @@
+[package]
+name = "auditoria-domain"
+description = "Módulo auditoría: dominio (eventos auditables)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+kernel.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+time.workspace = true
+
+[lints]
+workspace = true

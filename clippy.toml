@@ -1,0 +1,8 @@
+# unwrap/expect/panic están prohibidos en código de producción (ver [workspace.lints]),
+# pero se permiten dentro de pruebas.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+allow-print-in-tests = true
+doc-valid-idents = ["PostgreSQL", "EdDSA", "UUIDv7", "OWASP", "Argon2id", "JWT", "MinIO", "..", "admin_cliente", "HttpOnly"]

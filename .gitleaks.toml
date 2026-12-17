@@ -1,0 +1,9 @@
+title = "mas-dairy-service"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Valores de ejemplo y de pruebas"
+paths = ['''\.env\.example''']
+regexes = ['''solo-para-pruebas-locales''', '''contrasena-de-prueba-123''']

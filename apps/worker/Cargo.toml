@@ -1,0 +1,16 @@
+[package]
+name = "worker"
+description = "Binario de trabajos en segundo plano (vacío en la fase 0)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true
