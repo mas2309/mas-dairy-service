@@ -1,0 +1,15 @@
+[package]
+name = "clientes-domain"
+description = "Módulo clientes (tenancy): dominio."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+kernel.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

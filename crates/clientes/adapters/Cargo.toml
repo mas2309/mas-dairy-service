@@ -1,0 +1,23 @@
+[package]
+name = "clientes-adapters"
+description = "Módulo clientes (tenancy): adaptador PostgreSQL."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+auditoria-adapters.workspace = true
+auditoria-application.workspace = true
+clientes-application.workspace = true
+clientes-domain.workspace = true
+identidad-adapters.workspace = true
+identidad-domain.workspace = true
+kernel.workspace = true
+plataforma-db.workspace = true
+sqlx.workspace = true
+
+[lints]
+workspace = true

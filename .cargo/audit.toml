@@ -1,0 +1,9 @@
+# cargo-audit revisa todo Cargo.lock, incluidas dependencias opcionales que nunca se
+# compilan. sqlx-macros registra en el lock los drivers de SQLite y MySQL aunque solo
+# usamos PostgreSQL. `cargo tree -i libsqlite3-sys` y `cargo tree -i rsa@0.9.10` no
+# devuelven nada, y cargo-deny (que sí mira el grafo real) no los reporta.
+[advisories]
+ignore = [
+    "RUSTSEC-2026-0459", # libsqlite3-sys: solo en el lock vía sqlx-sqlite, no se compila
+    "RUSTSEC-2023-0071", # rsa 0.9: solo en el lock vía sqlx-mysql, no se compila
+]

@@ -1,0 +1,16 @@
+[package]
+name = "plataforma-db"
+description = "Infraestructura de PostgreSQL compartida: pool, migraciones y transacciones por tenant."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+kernel.workspace = true
+sqlx.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true
