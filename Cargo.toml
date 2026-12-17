@@ -42,7 +42,7 @@ test-support = { path = "crates/test-support" }
 api = { path = "apps/api" }
 
 # Terceros
-argon2 = "0.5"
+argon2 = "0.6"
 async-trait = "0.1"
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "tokio", "query", "matched-path"] }
 base64 = "0.23"
