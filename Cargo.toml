@@ -64,7 +64,7 @@ tower-http = { version = "0.6", features = ["cors", "limit", "timeout", "request
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json", "fmt"] }
 uuid = { version = "1", features = ["v7", "serde"] }
-validator = { version = "0.20", features = ["derive"] }
+validator = { version = "0.21", features = ["derive"] }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
