@@ -48,7 +48,7 @@ axum = { version = "0.8", default-features = false, features = ["http1", "json",
 base64 = "0.23"
 cargo_metadata = "0.23"
 ed25519-dalek = { version = "3", features = ["pkcs8", "pem"] }
-getrandom = "0.3"
+getrandom = "0.4"
 governor = "0.10"
 http-body-util = "0.1"
 jsonwebtoken = { version = "12", default-features = false, features = ["use_pem", "rust_crypto"] }
