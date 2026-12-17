@@ -52,4 +52,3 @@ La API no tiene `UPDATE`/`DELETE` y un trigger bloquea cambios incluso al dueño
 ## Pendiente para fases siguientes
 
 - Rate limiting distribuido (Redis) si se corre más de una instancia de la API.
-- Fijar las GitHub Actions por SHA (Dependabot ya las actualiza semanalmente).

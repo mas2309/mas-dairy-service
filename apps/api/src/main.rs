@@ -27,6 +27,8 @@ use sqlx::postgres::{PgConnectOptions, PgSslMode};
 #[tokio::main]
 async fn main() -> ExitCode {
     telemetria::iniciar();
+    // Solo se leen los subcomandos; nunca se usa argv[0] (la ruta del ejecutable).
+    // nosemgrep: rust.lang.security.args.args
     let argumentos: Vec<String> = std::env::args().skip(1).collect();
     let resultado = match argumentos.first().map(String::as_str) {
         None | Some("servir") => servir().await,

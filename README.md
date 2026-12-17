@@ -48,7 +48,7 @@ Reglas que el CI hace cumplir:
 ```bash
 cargo build
 cargo fmt --all --check
-cargo clippy --workspace --all-targets -- -D warnings -W clippy::pedantic
+cargo clippy --workspace --all-targets -- -D warnings   # pedantic ya viene de Cargo.toml
 # Las pruebas de integración crean una base nueva por prueba en este servidor:
 TEST_DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres cargo test --workspace
 ```
